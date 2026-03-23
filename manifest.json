@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Next Topic Clicker",
+  "version": "1.0",
+  "description": "Automatically clicks buttons labeled 'Next topic'",
+  "permissions": ["scripting"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
